@@ -31,6 +31,10 @@ public class TriggerAudio : MonoBehaviour
     public AudioSource choirSource;
     public AudioObject choirTriggerClip;
 
+    [Header("Flower Animation")]
+    public FlowerSpawner flowerSpawner;
+    public AudioObject flowerTriggerClip;
+
     [Range(0f, 1f)]
     public float choirVolume = 0.5f;
 
@@ -101,6 +105,11 @@ public class TriggerAudio : MonoBehaviour
         if (audio == musicTriggerClip && movingMusic != null)
         {
             movingMusic.PlayMusic();
+        }
+
+        if (audio == flowerTriggerClip && flowerSpawner != null)
+        {
+            flowerSpawner.SpawnFlower();
         }
 
         if (audio == choirTriggerClip &&
