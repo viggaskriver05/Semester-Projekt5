@@ -5,6 +5,8 @@ using System.Collections.Generic;
 
 public class TriggerAudio : MonoBehaviour
 {
+    public event System.Action<AudioObject> OnLineStarted;  //Added for the animations to know when to play
+
     public AudioObject clipToPlay;
 
     [Min(0f)]
@@ -101,6 +103,7 @@ public class TriggerAudio : MonoBehaviour
     private void PlayNarration(AudioObject audio)
     {
         Vocals.instance.Say(audio);
+        OnLineStarted?.Invoke(audio);   //Also added to listen for when the animations should start
 
         if (audio == musicTriggerClip && movingMusic != null)
         {

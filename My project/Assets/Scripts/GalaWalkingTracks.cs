@@ -7,30 +7,26 @@ public class GalaWalkingTracks : MonoBehaviour
     public List<GameObject> walktracks;
 
     [Header("Galatea speed")]
-        [Tooltip("The speed Galatea will be moving towards the trackmarks")]
+        [Tooltip("The speed Galatea will be moving towards the trackpoints")]
         [SerializeField] float walkingSpeed;
 
-        [Tooltip("The speed when Galatea turns towards a trackmark")]
+        [Tooltip("The speed when Galatea turns towards a trackpoint")]
         [SerializeField] float turnSpeed;
 
     [Header("Animator")]
-    [SerializeField] Animator galaAnimator;
+        [Tooltip("The object where the Galatea animator is on. This case GalateaModel2")]  
+        [SerializeField] Animator galaAnimator;
 
     private bool galaWalking = false;
 
     int index = 0;
 
-    private void Start()
-    {
+    public void GalaStartWalking()          //Help from ChatGPT to setup a method that can be called when it is suppose to
+     {
         galaWalking = true;
         galaAnimator.SetBool("GalaWalking", true);
+
     }
-    /* public void GalaStartWalking()
-     {
-
-
-
-     }*/
 
     void Update()
     {
