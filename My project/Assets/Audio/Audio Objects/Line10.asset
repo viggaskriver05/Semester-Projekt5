@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Line10
   m_EditorClassIdentifier: Assembly-CSharp::AudioObject
   clip: {fileID: 8300000, guid: 0ccbbe6258a62f040906d273f21913a7, type: 3}
-  subtitle: "He imagined himself solitary in the midst of that lovely glade. \u201CEden!\u201D
+  subtitle: "He imagined himself alone in the midst of that lovely glade. \u201CEden!\u201D
     he muttered, and the swelling music of unseen voices answered."
