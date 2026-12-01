@@ -35,12 +35,12 @@ public class FlowerSpawner : MonoBehaviour
         GameObject[] trees =
             GameObject.FindGameObjectsWithTag("Tree");
 
-        BoxCollider nearestTree = null;
+        Collider nearestTree = null;
         float nearestDistance = Mathf.Infinity;
 
         foreach (GameObject tree in trees)
         {
-            BoxCollider treeCollider = tree.GetComponent<BoxCollider>();
+            Collider treeCollider = tree.GetComponent<Collider>();
 
             if (treeCollider == null || !treeCollider.enabled)
                 continue;
